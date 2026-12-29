@@ -1,0 +1,30 @@
+{
+  "seed": 24772509,
+  "source_file": "T1.csv",
+  "source_origin": "local",
+  "source_dataset": "T1.csv wind turbine SCADA dataset from coderkhongodo/data_wind",
+  "timestamp_column": "Date/Time",
+  "numeric_columns": [
+    "LV ActivePower (kW)",
+    "Wind Speed (m/s)",
+    "Theoretical_Power_Curve (KWh)",
+    "Wind Direction (\u00b0)"
+  ],
+  "target_column": "LV ActivePower (kW)",
+  "mlp_features": [
+    "Wind Speed (m/s)",
+    "Wind Direction (\u00b0)"
+  ],
+  "theoretical_reference_column": "Theoretical_Power_Curve (KWh)",
+  "rows": 50530,
+  "start_time": "2018-01-01 00:00:00",
+  "end_time": "2018-12-31 23:50:00",
+  "most_common_sampling_interval": "0 days 00:10:00",
+  "nonstandard_time_gaps": 32,
+  "missing_cells_injected": 606,
+  "spike_cells_injected": 202,
+  "gaussian_noise_cells_injected": 2021,
+  "gaussian_noise_std_as_column_iqr_fraction": 0.02,
+  "synthetic_faults_only": true,
+  "note": "The source file contains no real row-level fault labels. Missing values, spikes, and small Gaussian sensor perturbations are synthetic teaching examples."
+}
